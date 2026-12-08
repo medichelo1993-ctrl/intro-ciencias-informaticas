@@ -1,1 +1,1 @@
-# intro-ciencias-informaticas
+El rol del inngeniero en Cuba no es solo programar, es buscar soluciones novedosas y adaptadas a las situaciones difíciles y de restricciones que enfrentamos.Además con pocos recursos debemos hacerle frente a los desafíos de ciberseguridad que nos impone la realización de nuevos proyectos con el mínimo de recursos pero con la innovación y la creatividad y la competencia que nos debe caracterizar # intro-ciencias-informaticas
